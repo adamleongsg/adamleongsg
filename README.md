@@ -6,9 +6,13 @@ Building intelligent, reliable and automated systems at the intersection of fina
 
 ## About Me
 
-I am interested in designing and developing cloud-native applications, financial systems, and AI-powered automation.
+I am passionate about building intelligent, reliable, and scalable systems at the intersection of finance and technology.
 
-My work combines mathematics, investment research, software engineering and cloud infrastructure to transform complex problems into practical, scalable and systematic solutions.
+With a background in mathematics, investment research, and software development, my interests span cloud engineering, DevOps, financial systems, and applied artificial intelligence.
+
+My focus is on transforming complex problems into practical, systematic, and automated solutions through software engineering, cloud infrastructure, and data-driven decision-making.
+
+I believe technology should not only solve problems but also create sustainable, long-term value.
 
 ## Areas of Focus
 
@@ -16,67 +20,71 @@ My work combines mathematics, investment research, software engineering and clou
 - DevOps & Infrastructure Automation
 - Financial Systems Engineering
 - Systematic Investment & Trading Automation
-- AI Applications & Research Automation
+- Applied AI & Intelligent Automation
 - Data Engineering & Analytics
 
-## Technology Stack
+## Technical Skills & Technology Stack
 
 ### Programming & Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
-### Cloud & DevOps
+### Cloud & Infrastructure
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![IaC](https://img.shields.io/badge/Infrastructure_as_Code-844FBA?style=flat-square)
+
+### DevOps & Automation
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Containerisation](https://img.shields.io/badge/Containerisation-2496ED?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD_Pipelines-2088FF?style=flat-square)
 
-### Data & AI
+### Data Engineering & Analytics
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![AI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-356655?style=flat-square)
 
-### Currently Developing My Skills
+### Artificial Intelligence
 
-- Docker and containerisation
-- Terraform and Infrastructure as Code
-- CI/CD pipelines
-- Cloud architecture and system design
-- AI agent development
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-60458C?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agent_Development-60458C?style=flat-square)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-60458C?style=flat-square)
+![AI Automation](https://img.shields.io/badge/AI_Automation-60458C?style=flat-square)
 
-## Selected Projects
+### Architecture & System Design
 
-### Million Leaf Investment Operating System (MIOS)
-*In Development*
-
-A systematic investment platform integrating investment rules, risk management and automated trade execution.
-
-### Intelligence & Research Automation
-*Planned*
-
-An AI-powered platform for intelligence collection, automated research and structured analysis.
-
-### Cloud & DevOps Engineering Labs
-
-Hands-on implementations of cloud infrastructure, deployment, networking, monitoring and automation.
+![Cloud Architecture](https://img.shields.io/badge/Cloud_Architecture-4285F4?style=flat-square)
+![System Design](https://img.shields.io/badge/System_Design-475569?style=flat-square)
+![Cloud Native](https://img.shields.io/badge/Cloud_Native_Applications-326CE5?style=flat-square)
+![Financial Systems](https://img.shields.io/badge/Financial_Systems-356655?style=flat-square)
 
 ## Education
 
 **Singapore University of Social Sciences (SUSS)**
 
-BSc Mathematics — Minor in Information Technology (In Progress)
+- Bachelor of Science in Mathematics
+- Minor in Information Technology
 
 ## Connect with Me
 
-- [Personal Website](https://adamleong.sg)
-- [Million Leaf](https://millionleaf.com)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://adamleong.sg)
+[![Million Leaf](https://img.shields.io/badge/Million_Leaf-228B22?style=flat-square)](https://millionleaf.com)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@adamleongSG)
 
 ---
 
-*Engineering systems. Automating decisions. Creating long-term value.*
+*Engineering systems. Automating processes. Creating long-term value.*
