@@ -32,6 +32,18 @@ I believe technology should not only solve problems but also create sustainable,
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 
+### Algorithmic Trading & Charting
+
+![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=flat-square&logo=tradingview&logoColor=white)
+![MQL for MetaTrader](https://img.shields.io/badge/MQL_for_MetaTrader-2F5F9E?style=flat-square)
+![Trading Automation](https://img.shields.io/badge/Trading_Automation-356655?style=flat-square)
+
+### Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
 ### Cloud & Infrastructure
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
